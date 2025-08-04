@@ -1,0 +1,58 @@
+<p>Directives in Angular</p>
+<h1>Builtin Directives</h1>
+<div>
+  <div>Structural Directives</div>
+  <h4>*ngIf</h4>
+  <p *ngIf="this.age >= 18">
+    This is displayed because age of student is greater than 18
+  </p>
+
+  <br />
+
+  <h4>*ngFor</h4>
+  <select>
+    <option *ngFor="let sub of subjects">{{ sub }}</option>
+  </select>
+
+  <br />
+  <br />
+
+  <h4>[ngSwitch]</h4>
+  <div [ngSwitch]="rank">
+    <div *ngSwitchCase="'First'">
+      <p>{{ name }} is a First Ranker in standard 10th</p>
+    </div>
+    <div *ngSwitchCase="'second'">
+      <p>{{ name }} is a second Ranker in standard 10th</p>
+    </div>
+    <div *ngSwitchDefault>
+      <p>{{ name }} did not recived any rank</p>
+    </div>
+  </div>
+</div>
+<hr />
+<br />
+<h1>Attribute Directive</h1>
+<h5>[ngClass] is used in Attribute Directive</h5>
+<div [ngClass]="this.age >= 18 ? 'classA' : 'classB'">
+  <p>Hellow this is a example of attribute directive</p>
+</div>
+<div [ngClass]="this.age > 18 ? 'classA' : 'classB'"></div>
+<br />
+<h1>ngStyle</h1>
+<h5>[ngStyle] is used in case of ngStyle</h5>
+<p [ngStyle]="{ color: age >= 18 ? 'green' : 'green' }">Welcome to Sanjivani</p>
+<br />
+<hr />
+<br />
+<h1>Component as Directive</h1>
+
+<h1>COUNTDOWN TIMER</h1>
+<div>
+  <p>{{ updateDisplay() }}</p>
+  <button (click)="statrTimer()">Start</button>
+  <button (click)="pauseTimer()">Pause</button>
+  <button (click)="resetTimer()">Reset</button>
+</div>
+
+

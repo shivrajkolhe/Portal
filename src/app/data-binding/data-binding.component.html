@@ -1,0 +1,48 @@
+
+<h1>Data Binding</h1>
+<div class="row">
+    <div class="col-md-3">
+        <h3>One way data Binding</h3>
+        <h5>String Interploation</h5>
+        <p>{{this.a}}</p>
+    </div>
+    
+    <div class="col-md-3">
+        <h5>property binding or Attribute</h5>
+        <a [href]="link1">youTube</a>
+        <input [type]="lname">
+    </div>
+    
+    <div class="col-md-3">
+        <h5>Event Binding</h5>
+        <button (click)="onSubmit()" class="btn btn-primary">On Click</button>
+    </div>
+    
+    <div class="col-md-3">
+        <h3>Two Way Data binding</h3>
+        <input type="text" name="fname" [(ngModel)]="fname">
+        {{fname}}
+    </div>
+    <div>
+        <h3>DOM</h3>
+        <p id="dom">Welcome to world of JS</p>
+    </div>
+    <div>
+        <button (click)="onAlert()">Alert</button>
+        <button (click)="onConfirm()">confirm</button>
+        <button (click)="onPromta()">promt</button>{{add}}
+    </div>
+</div>
+
+<div>
+  <h4>Reactive Form</h4>
+  <form [formGroup]="usfrom" (ngSubmit)="onSubmitUs(usfrom)">
+    <div>
+      <label for="username">Enter Username:</label>
+      <input type="text" formControlName="usernames" />
+    </div>
+    <div>
+        <button type="submit">submitdata</button>
+    </div>
+  </form>
+</div>

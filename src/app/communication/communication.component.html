@@ -1,0 +1,12 @@
+<p>communication works!</p>
+<h4>data from child is {{dataFromChild}}</h4>
+<app-child  [pData]="'Shiv'" [childData]="'Sanjivani'" (childEvents)="fetchData($event)"></app-child>
+
+<!-- <app-directives></app-directives> -->
+
+<div>
+    <app-comp-a></app-comp-a>
+</div>
+<div>
+    <app-comp-b></app-comp-b>
+</div>

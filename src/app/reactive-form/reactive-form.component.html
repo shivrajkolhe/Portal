@@ -1,0 +1,81 @@
+<p>reactive-form works!</p>
+<form [formGroup]="regForm" (ngSubmit)="register(regForm)">
+   <div>
+    <label for="fname">Name: </label>
+    <input type="text" name="fname" placeholder="Enter your First Name" formControlName="fname">
+   </div>
+
+   <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+<br>
+<br>
+<br>
+<hr>
+<br>
+<h3>Exaple of Pipes</h3>
+<p>String Pipes</p>
+<p>{{name | uppercase}}</p>
+<p>{{name | lowercase}}</p>
+<p>{{name | titlecase}}</p>
+<br>
+<br>
+<p>Date Pipe</p>
+<p>{{date}}</p>
+<p>{{date | date:'short'}}</p>
+<p>{{date | date:'medium'}}</p>
+<p>{{date | date:'dd/mm/yy'}}</p>
+<p>{{date | date:'dd/mmm/yy'}}</p>
+<p>{{date | date:'dd/mmm/yyy'}}</p>
+<br>
+<br>
+<p>Json Pipe</p>
+<p>Json Data: {{jsonobj | json}}</p>
+<br>
+<br>
+<p>Slice Pipe</p>
+<p>{{name | uppercase}}</p>
+<p>{{name | slice:2}}</p>
+<p>{{name | slice:2:8}}</p>
+<br>
+<br>
+<p>Currency Pipe</p>
+<p>Indian {{Rs | currency:'IND'}}</p>
+<p>USA {{Rs | currency:'USD'}}</p>
+<p>Europe {{Rs | currency:'EUR'}}</p>
+
+<br>
+<br>
+<br>
+<h1>Custome Pipe</h1>
+<label>Enter a Payment: </label>
+<input type="number" name="payment" placeholder="Enter Your Payment in Ruppies" [(ngModel)]="payment">
+<p>Your Payment in USA will be  {{ payment |currencyPipe}}</p>
+<button (click)="getDataApi()">Get APi Data</button>
+
+<h1>Task</h1>
+<label for="">Select Country</label>
+<select name="" id="country" onchange="updateStates()">
+   <option value="">--select country---</option>
+   <option value="1">USA</option>
+   <option value="2">India</option>
+</select>
+
+<p>states</p>
+<select id="state">
+   <option value="">--select state---</option>
+</select>
+<script>
+   const state ={
+      1:['California','Texas' ],
+      2:['Karnataka','Maharashtra']
+   };
+
+   function updateStates(){
+      const countrySelected = document.getElementById('country');
+      const stateSelected = document.getElementById('state')
+      const countryId = countrySelected.value;
+
+
+   }
+</script>
+

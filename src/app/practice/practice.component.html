@@ -1,0 +1,16 @@
+<p>{{a}}</p>
+<a [href]="link">youtube</a>
+<input type="text" [(ngModel)]="fname">
+<h6>{{fname}}</h6>
+<option value="" *ngFor="let m of data">{{m}}</option>
+
+<div [ngSwitch]="country">
+    <div *ngSwitchCase="'INDIA'">India</div>
+    <div *ngSwitchCase="'AUST'">sdsa</div>
+</div>
+
+<div [ngClass]="(age>=18)?'classA':'classB' ">vhgvjhgvhj</div>
+<p>{{a | uppercase}}</p>
+<p>{{date}}</p>
+<p>{{age |currencypractice}}</p>
+
